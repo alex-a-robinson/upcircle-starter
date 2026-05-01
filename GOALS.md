@@ -2,48 +2,57 @@
 
 ## Who I Am
 
-**Will Brightman** — co-founder, UpCircle Beauty.
+<!-- Claude: ask the team member to fill this in during onboarding. Pull in tone, working style, what energises and what drains them. -->
 
-Built UpCircle with Anna on the idea that beauty ingredients destined for landfill (coffee grounds, argan shells, olive stones) make brilliant skincare. We've grown into a multi-region DTC brand with retail and marketplace presence, and a real subscription base. Day-to-day I run finance, ops and the agency relationships; Anna leads brand and product.
+**Name:** TODO
+**Role:** TODO
+**At UpCircle since:** TODO
 
 **Working style:**
-- Numbers-led but not numb to brand
-- Prefer short docs, fast decisions, weekly rhythm
-- Trust the team but want visibility, not surprises
+- TODO
 
-**What energises me:** simple systems that take a chunk of monthly admin off my plate.
-**What drains me:** spreadsheets that don't reconcile, agency reports that obscure rather than clarify.
+**What energises me:** TODO
+**What drains me:** TODO
 
 ---
 
 ## What I Own
 
+<!-- Claude: ask which areas of the business this person owns. Build the table out from their answer. Examples below — replace with their actual remit. -->
+
 | Area | Description | Key Metric |
 |------|-------------|------------|
-| Group P&L | Consolidated multi-region close, monthly | Days-to-close |
-| Cash + working capital | Rolling 13-week forecast, FX exposure, inventory cover | Weeks of cover, runway |
-| Marketing efficiency | Spend / MER / nCAC across UK/US/EU | MER (target 3-5x) |
-| Retention economics | Subscription, repeat rate, LTV by cohort | 90/180-day repeat rate |
-| Supplier + fulfilment | WALT (UK), Veracore (US), IRE fulfilment | On-time dispatch %, stockout days |
-| Tax + compliance | UK VAT, IE OSS, US sales tax, three corp-tax filings | Filings on time |
+| TODO | TODO | TODO |
 
-**Shared with Anna:** brand voice, product roadmap, PR.
-**Shared with Alex (Begly):** the AI / Claude operating system itself, automations layer.
+**Shared ownership:** TODO
 
 ---
 
-## 2026 Goals
+## Current Quarter Goals
 
-### Goal 1: Close the books in <10 working days, all three regions
-<!-- TODO: baseline, target date, key initiatives -->
+<!-- Claude: when the team member has filled in their ownership, help them turn each area into a concrete quarterly goal with a baseline, a target, and the key initiatives that get them there. -->
 
-### Goal 2: Single MER dashboard live across UK / US / EU
-<!-- TODO: scope (daily? weekly?), data sources, owner -->
+### Goal 1: TODO
 
-### Goal 3: Retention lift via Klaviyo + Skio
-<!-- TODO: define metric — repeat rate? subscription churn? LTV? -->
+**Metric:** TODO
+- **Baseline:** TODO
+- **Target:** TODO
+- **Why it matters:** TODO
 
-### Goal 4: <!-- TODO -->
+**Key initiatives:**
+- TODO
+
+**Status:** 🟡
+
+---
+
+### Goal 2: TODO
+
+<!-- Same shape as Goal 1 -->
+
+---
+
+### Goal 3: TODO
 
 ---
 
@@ -51,13 +60,9 @@ Built UpCircle with Anna on the idea that beauty ingredients destined for landfi
 
 | Person | Role | Relationship | Notes |
 |--------|------|--------------|-------|
-| Anna Brightman | Co-founder | Sister / co-CEO | Brand, product, PR |
-| Alex Robinson | Begly / fractional | Retainer | Sets up the AI ops layer + automations |
-| <!-- TODO --> | Agency lead (Meta) | External | |
-| <!-- TODO --> | Accountant (UK) | External | Optiat Ltd |
-| <!-- TODO --> | Accountant (US) | External | |
-| <!-- TODO --> | Accountant (IE) | External | |
-| Meg / Misha | CS team | Internal | Daily ticket queue |
+| Anna Brightman | Co-founder | Internal | Brand, product, PR |
+| William Brightman | Co-founder | Internal | Finance, ops, agency relationships |
+| TODO | TODO | TODO | TODO |
 
 ---
 
