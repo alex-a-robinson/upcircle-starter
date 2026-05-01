@@ -1,0 +1,12 @@
+# Never commit real credentials
+_Registry/Secrets.local.md
+*.local.md
+.env
+.env.*
+
+# Scratch
+_temp/
+.DS_Store
+
+# Local state
+.claude/local/
